@@ -16,3 +16,13 @@ print('Hyvää huomenta', etunimi)
 print('Mitäs tänään tehtäisiin?)
 
 ```
+| Asetus | Arvo |
+|---|---|
+|Ram| 64GB |
+CPU | Intel i7
+HDU | 10 Gbps
+NCI | 10 Gbps
+
+> :warning: Älä koskaan  kooda yli kahta tuntia uhteen menoon.
+
+> :bulb:Käveta tälä
