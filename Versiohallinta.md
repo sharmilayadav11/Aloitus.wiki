@@ -17,4 +17,14 @@ Merge | Haaran koodin lisääminen tiseen haaraan
 Clone | Kloonous, tehdään etärepositoriosta paikallinen repositorio
 Fork | Toisen omistajan repositoriosta omaan käyttöön tehty klooni
 
+
+
 ![Periaatekaavio versiohallintaan](https://github.com/sharmilayadav11/Aloitus/blob/main/Docs/Pictures/Versiohallinta.drawio.png)
+
+
+1. Tiedostohallinta: tiedostojen ja kansioiden lisääminen. Normaali koodin editointi tehdään täällä.
+2. Versiohallinta: Tiedostojen siirto versiohallintaan ja uusien versioiden luonti.
+3. Debuggaustila: Virheiden haku ja muuttujien valvonta
+4. Laajennusten hallinta: Lisääminen, konfigurointi ja päivittäminen
+5. Laajennusten hallinta: Lisäosien lisääminen, konfigurointi ja päivittäminen.
+6. Testaustila: Testien suorittaminen ja testitulosten katselu.
