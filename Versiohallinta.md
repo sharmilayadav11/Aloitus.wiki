@@ -43,3 +43,16 @@ Fork | Toisen omistajan repositoriosta omaan käyttöön tehty klooni
 7. 6 Talllentamattoman muutoksen symboli, 'ctrl' + 's' tallentaa muutoksen, 'cltr' +'k'+'s' kaikki muuttuneet tiedostot
 7. Ohjelman suoritus: Suorittaa aktiivisessa ikkunanssa olevan ohjelmakoodin
 8. Ikkunann jako: Tekee uusia
+
+
+#
+9.Commit-
+### Muutoksen tyypit
+Edellisen kuvan kohdassa 4 näkyy kirjain , jonka perusteella nähdään, mitä tiedostolle on tapahtunut. kirjaintenselitykset ilmenevät seuraavasta tauluksota
+
+| Kirjain | Merkitys|
+|---|---|
+U | Untracked uusi tiedosto, jota ei ole vielä viety versiohallintaan
+A | Added uusi tiedosto, jola on viety versiohallintaaan
+M | Modified tiedostoa on muokattu edellisen tallennuksen jälkeen
+D | Delete, teidosto on poistettu version tallennuksen jälkeen
