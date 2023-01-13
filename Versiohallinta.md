@@ -21,6 +21,8 @@ Fork | Toisen omistajan repositoriosta omaan käyttöön tehty klooni
 
 ![Periaatekaavio versiohallintaan](https://github.com/sharmilayadav11/Aloitus/blob/main/Docs/Pictures/Versiohallinta.drawio.png)
 
+![image](https://user-images.githubusercontent.com/122268263/212317770-7c214660-49a9-4eab-8960-0e8001927c8e.png)
+
 
 1. Tiedostohallinta: tiedostojen ja kansioiden lisääminen. Normaali koodin editointi tehdään täällä.
 2. Versiohallinta: Tiedostojen siirto versiohallintaan ja uusien versioiden luonti.
@@ -28,3 +30,6 @@ Fork | Toisen omistajan repositoriosta omaan käyttöön tehty klooni
 4. Laajennusten hallinta: Lisääminen, konfigurointi ja päivittäminen
 5. Laajennusten hallinta: Lisäosien lisääminen, konfigurointi ja päivittäminen.
 6. Testaustila: Testien suorittaminen ja testitulosten katselu.
+7. 6 Talllentamattoman muutoksen symboli, 'ctrl' + 's' tallentaa muutoksen, 'cltr' +'k'+'s' kaikki muuttuneet tiedostot
+7. Ohjelman suoritus: Suorittaa aktiivisessa ikkunanssa olevan ohjelmakoodin
+8. Ikkunann jako: Tekee uusia
