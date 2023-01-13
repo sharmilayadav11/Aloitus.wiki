@@ -17,4 +17,4 @@ Merge | Haaran koodin lisääminen tiseen haaraan
 Clone | Kloonous, tehdään etärepositoriosta paikallinen repositorio
 Fork | Toisen omistajan repositoriosta omaan käyttöön tehty klooni
 
-![Periaatekaavio versiohallintaan](https://github.com/sharmilayadav11/Aloitus/commit/b428cdd3f06cfe5d8dd9db5bb2905eefbf79b2c6#diff-39332ccbbc56909ce2c9b9c0faf378633ae30c0220c344caf2163eee1fc2d65d)
+![Periaatekaavio versiohallintaan](https://github.com/sharmilayadav11/Aloitus/blob/main/Docs/Pictures/Versiohallinta.drawio.png)
