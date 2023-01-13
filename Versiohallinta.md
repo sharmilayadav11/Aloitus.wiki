@@ -17,6 +17,16 @@ Merge | Haaran koodin lisääminen tiseen haaraan
 Clone | Kloonous, tehdään etärepositoriosta paikallinen repositorio
 Fork | Toisen omistajan repositoriosta omaan käyttöön tehty klooni
 
+1. Avaa tiedoston katselua varten
+2. Kumoa tiedostoon tehdyt muutokset
+3. Lisää tietosto versiohallintaan (ei tee vielä uutta versiota)
+4. Muutoksen typpi: Mitä teidostolle on tapahtunut
+5. Puunäkymä:mitkätiedosto ja missä
+6. Uuden version luominen : _commit_ vaatii selityksen kirjoittamisen
+7. Päivitys: Tarkistaa muutokset _fetch 
+6. Yhteenvetoteksti versiosta: ** Pakollinen** tietoo uuta versiota luotaessa!
+9. Commit- painike, toimii kuten 6
+
 
 
 ![Periaatekaavio versiohallintaan](https://github.com/sharmilayadav11/Aloitus/blob/main/Docs/Pictures/Versiohallinta.drawio.png)
